@@ -1,0 +1,26 @@
+[
+  {
+    "customerCode": 1234567891234,
+    "invoiceType": "online",
+    "amount": 12.99,
+    "invoiceDate": "2025-12-17"
+  },
+  {
+    "customerCode": 1234567891235,
+    "invoiceType": "online",
+    "amount": 17.99,
+    "invoiceDate": "2025-12-15"
+  },
+  {
+    "customerCode": 1234567891236,
+    "invoiceType": "online",
+    "amount": 89.99,
+    "invoiceDate": "2025-12-16"
+  },
+  {
+    "customerCode": 1234567891237,
+    "invoiceType": "online",
+    "amount": 199.99,
+    "invoiceDate": "2025-12-17"
+  }
+]
